@@ -1,0 +1,7 @@
+.container{max-width:720px;margin:40px auto;font-family:system-ui,Arial,sans-serif}
+form{display:grid;gap:8px;margin-bottom:16px}
+input,textarea{padding:8px;border:1px solid #ccc;border-radius:6px}
+button{padding:8px 12px;cursor:pointer}
+#notes{list-style:none;padding:0}
+#notes li{padding:8px;border:1px solid #eee;border-radius:6px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px}
+.actions button{margin-left:4px}
